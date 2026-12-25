@@ -4,7 +4,7 @@ Phạm vi kiểm tra: `index.html` bản tiếng Việt, gồm banner desktop, b
 
 ## Đã xử lý
 
-Chữ quảng bá được nhúng trong các ảnh banner sau đã được che kín bằng nền tương ứng và dựng lại bằng HTML/CSS. Ảnh sản phẩm gốc vẫn được giữ nguyên, không kéo méo hoặc thay thế bằng ảnh AI:
+Chữ quảng bá tiếng Anh trong các ảnh banner sau đã được xử lý trên bản sao dành riêng cho trang tiếng Việt tại `assets/images/vi-home/`. Phần chữ marketing được loại khỏi ảnh nền bằng xử lý ảnh thủ công, sau đó dựng lại bằng HTML/CSS đúng vùng chữ và tỷ lệ của bố cục gốc. Không dùng mảng nền lớn để đè lên banner; ảnh sản phẩm, logo chứng nhận và tỷ lệ thiết kế được giữ nguyên, không kéo méo hoặc thay thế bằng ảnh AI:
 
 - `assets/images/90cGGyH8.png` và `78tR2QYB.png` — DT610.
 - `assets/images/93Jbf2rY.png` và `0922002bH2pK.jpg` — SP35.
@@ -26,7 +26,7 @@ Các tiêu đề, mô tả, điều hướng và nội dung hiển thị trực 
 
 ### Văn bản nằm trong hình ảnh
 
-Đã xử lý các slogan và mô tả marketing chính trong danh sách trên bằng lớp HTML/CSS. Các hình ảnh sản phẩm thật và bố cục hình nền vẫn được giữ lại.
+Các bản ảnh `vi-home` là bản sao đã loại phần slogan/mô tả marketing tiếng Anh, còn sản phẩm thật, logo thương hiệu/chứng nhận và bố cục hình nền vẫn được giữ lại. Lớp HTML/CSS trong `index.html` chỉ đặt chữ Việt vào đúng vị trí tương ứng, không chồng một hộp lớn lên ảnh.
 
 ### Văn bản nằm trong video
 
