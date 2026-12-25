@@ -1,0 +1,51 @@
+# Kiểm tra Việt hóa trang chủ
+
+Phạm vi kiểm tra: `index.html` bản tiếng Việt, gồm banner desktop, banner mobile, slider nội dung, ảnh tin tức và các ảnh sản phẩm được gọi trực tiếp trên trang chủ.
+
+## Đã xử lý
+
+Chữ quảng bá được nhúng trong các ảnh banner sau đã được che kín bằng nền tương ứng và dựng lại bằng HTML/CSS. Ảnh sản phẩm gốc vẫn được giữ nguyên, không kéo méo hoặc thay thế bằng ảnh AI:
+
+- `assets/images/90cGGyH8.png` và `78tR2QYB.png` — DT610.
+- `assets/images/93Jbf2rY.png` và `0922002bH2pK.jpg` — SP35.
+- `assets/images/105n2jemD.png` và `6407Ki8saD.png` — RFID / Impinj Gen2X.
+- `assets/images/694xTdMa.png` và `126wiDNzw.png` — Android Enterprise.
+- `assets/images/96bctC26.png` và `96bctC26.webp` — DT630.
+- `assets/images/2907NH7JYC.png` và `68S4E2Cz.png` — U100.
+- `assets/images/0930043fXfGP.png` và `51rH8tSS.jpg` — K388 Pro.
+- `assets/images/3704BAtHtM.png` và `140202eixtGs.png` — RFG91.
+- `assets/images/banner-1920×780(1).jpg` và `banner-750×1180(1).jpg` — i9200.
+- `assets/images/968cbn5a.png` — ảnh tin UPad.
+- `assets/images/122j2WKDt.png` — ảnh tin DT50.
+
+## Phân loại nội dung
+
+### Văn bản HTML
+
+Các tiêu đề, mô tả, điều hướng và nội dung hiển thị trực tiếp trên trang chủ đã là tiếng Việt. Phần copy mới cho banner nằm trong `index.html` và kiểu hiển thị nằm trong `assets/css/home-vietnamese.css`.
+
+### Văn bản nằm trong hình ảnh
+
+Đã xử lý các slogan và mô tả marketing chính trong danh sách trên bằng lớp HTML/CSS. Các hình ảnh sản phẩm thật và bố cục hình nền vẫn được giữ lại.
+
+### Văn bản nằm trong video
+
+Trang chủ không chứa thẻ `<video>`, file video, iframe YouTube hoặc Vimeo. Mục “Video” chỉ là một thẻ hình ảnh liên kết đến `blog.html`.
+
+### Tên thương hiệu, model và thuật ngữ giữ nguyên
+
+`UROVO`, `DT610`, `DT630`, `SP35`, `U100`, `K388 Pro`, `RFG91`, `i9200`, `DT50`, `UPad`, `Impinj`, `Gen2X`, `Android Enterprise`, `Google Mobile Services`, `ARCore`, `EMVCo`, `Qualcomm`, `RAIN Alliance`, `RFID`, `NFC`, `OCR`, `AI`, `5G`, `IP68` và các tên sự kiện/địa điểm chính thức được giữ nguyên.
+
+## Tài nguyên cần chỉnh thủ công nếu muốn Việt hóa cả giao diện nằm bên trong màn hình sản phẩm
+
+Đây không phải slogan của trang mà là chữ nằm trong ảnh chụp màn hình thiết bị; muốn sửa đúng cần có ảnh UI gốc không chứa chữ hoặc file thiết kế gốc:
+
+- `assets/images/5008CXzsNA.png` — màn hình SP35 có `USTORE`, `HELLO`, `Pick me up to get started`.
+- `assets/images/6007xNxfXn.png` — màn hình thiết bị có các nhãn ứng dụng như `Enterprise Launcher`, `Gallery`, `Phone`, `Scanwedge`, `WiFi Diag` và `Battery Manager`.
+- `assets/images/7007C8nTP6.png` — màn hình CT58C có các nhãn ứng dụng tiếng Anh tương tự.
+- `assets/images/90cGGyH8.png` và `78tR2QYB.png` — chữ ngày/giờ và thao tác trên màn hình DT610; các logo chứng nhận được giữ nguyên.
+- `assets/images/2907NH7JYC.png` và `68S4E2Cz.png` — chữ trong giao diện cửa hàng hiển thị trên màn hình U100.
+- `assets/images/122j2WKDt.png` — chữ trong giao diện Android trên thiết bị DT50.
+- `assets/images/NRF27 NYC.png` và `assets/images/NRF2027_%E7%AB%96%E7%89%88Banner_602x954.png` — tên chính thức `NRF’27`, `Retail’s Big Show`, địa điểm và gian hàng; hiện giữ nguyên vì là thông tin sự kiện/địa danh chính thức.
+
+Nếu có file thiết kế gốc không chữ cho các tài nguyên cuối danh sách, có thể thay phần ảnh UI bằng bản đó rồi tiếp tục dựng chữ tiếng Việt bằng HTML/CSS mà không ảnh hưởng đến sản phẩm thật.

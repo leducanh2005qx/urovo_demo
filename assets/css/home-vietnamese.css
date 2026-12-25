@@ -1,0 +1,350 @@
+/* Vietnamese copy for text that is baked into homepage artwork. */
+.vi-banner {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  line-height: 1.18;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.vi-banner > img {
+  position: relative;
+  z-index: 0;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.vi-banner__copy,
+.vi-banner__models,
+.vi-banner__features {
+  position: absolute;
+  z-index: 2;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.vi-banner__copy strong,
+.vi-banner__copy span,
+.vi-banner__copy p,
+.vi-banner__copy ul {
+  display: block;
+  margin: 0;
+}
+
+.vi-banner__copy strong {
+  font-size: clamp(28px, 3.3vw, 66px);
+  line-height: 1;
+  font-weight: 800;
+}
+
+.vi-banner__copy span {
+  margin-top: 1.4%;
+  font-size: clamp(17px, 1.8vw, 38px);
+  font-weight: 700;
+}
+
+.vi-banner__copy p {
+  margin-top: 1.2%;
+  font-size: clamp(14px, 1.35vw, 28px);
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
+
+.vi-banner__copy ul {
+  margin-top: 3%;
+  padding-left: 1.2em;
+  font-size: clamp(12px, 1.15vw, 24px);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.vi-banner__models {
+  display: flex;
+  gap: 4%;
+  align-items: center;
+  min-height: 14%;
+  padding: 1% 1.5%;
+  color: #fff;
+  font-size: clamp(13px, 1.1vw, 23px);
+  font-style: italic;
+  background: #b5daf0;
+  border-radius: 4px;
+}
+
+.vi-banner__models span {
+  padding: 1% 2%;
+  white-space: nowrap;
+  background: rgba(181, 218, 240, .96);
+  border-radius: 4px;
+}
+
+.vi-banner--dt610 .vi-banner__copy {
+  top: 17%;
+  left: 7%;
+  width: 44%;
+  min-height: 55%;
+  padding: 2.2% 3%;
+  color: #111;
+  background: #eef8fd;
+}
+
+.vi-banner--dt610 .vi-banner__copy strong { color: #08a4e5; }
+.vi-banner--dt610 .vi-banner__models { top: 18%; left: 39%; width: 50%; min-height: 20%; }
+
+.vi-banner--sp35 .vi-banner__copy {
+  top: 12%;
+  left: 7%;
+  width: 46%;
+  min-height: 80%;
+  padding: 2.8% 3%;
+  color: #061b4d;
+  background: #fafdff;
+}
+
+.vi-banner--sp35 .vi-banner__copy strong { color: #1462d8; }
+.vi-banner--sp35 .vi-banner__copy span { font-size: clamp(18px, 2.1vw, 42px); }
+.vi-banner--sp35 .vi-banner__copy ul { list-style: none; padding: 0; color: #111; }
+.vi-banner--sp35 .vi-banner__copy li { margin: 2.6% 0; }
+
+.vi-banner--rfid .vi-banner__copy {
+  top: 24%;
+  left: 5%;
+  width: 39%;
+  min-height: 35%;
+  padding: 2.2% 2.8%;
+  color: #111;
+  background: #d7edfc;
+}
+
+.vi-banner--rfid .vi-banner__copy strong { font-size: clamp(22px, 2.8vw, 56px); }
+.vi-banner--rfid .vi-banner__copy span { color: #078be0; }
+
+.vi-banner--gold .vi-banner__copy {
+  top: 27%;
+  left: 8%;
+  width: 38%;
+  min-height: 32%;
+  padding: 2.2% 2.8%;
+  color: #111;
+  background: #daebfa;
+}
+
+.vi-banner--gold .vi-banner__copy strong { font-size: clamp(28px, 3.2vw, 62px); }
+.vi-banner--gold .vi-banner__copy span { color: #0879d9; }
+
+.vi-banner--dt630 .vi-banner__copy {
+  top: 16%;
+  left: 5%;
+  width: 40%;
+  min-height: 66%;
+  padding: 2.2% 2.8%;
+  color: #111;
+  background: #daeefb;
+}
+
+.vi-banner--dt630 .vi-banner__copy strong { font-size: clamp(22px, 2.7vw, 54px); }
+.vi-banner--dt630 .vi-banner__copy span { font-weight: 400; }
+.vi-banner--dt630 .vi-banner__copy ul { padding: 3% 5% 3% 12%; background: rgba(247, 252, 255, .97); border-radius: 12px; }
+
+.vi-banner--u100 .vi-banner__copy {
+  top: 8%;
+  left: 50%;
+  width: 44%;
+  min-height: 29%;
+  padding: 2% 2.5%;
+  color: #111;
+  background: #e0effb;
+}
+
+.vi-banner--u100 .vi-banner__copy strong { color: #08a9e8; }
+.vi-banner--u100 .vi-banner__copy span { font-size: clamp(18px, 2.2vw, 44px); }
+.vi-banner--u100 .vi-banner__features {
+  top: 73%;
+  left: 51%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 42%;
+  gap: 1.8%;
+}
+
+.vi-banner--u100 .vi-banner__features span {
+  min-height: 100%;
+  padding: 8% 5%;
+  color: #254d70;
+  font-size: clamp(10px, .8vw, 17px);
+  text-align: center;
+  background: #eef7fd;
+  border: 1px solid rgba(164, 203, 232, .8);
+  border-radius: 8px;
+}
+
+.vi-banner--k388 .vi-banner__copy {
+  top: 12%;
+  left: 5%;
+  width: 43%;
+  min-height: 52%;
+  padding: 2.5% 3%;
+  color: #fff;
+  background: #0794ee;
+}
+
+.vi-banner--k388 .vi-banner__copy strong { font-size: clamp(22px, 2.8vw, 56px); }
+.vi-banner--k388 .vi-banner__copy span { color: #fff; }
+.vi-banner--k388 .vi-banner__copy ul { padding-left: 1.2em; color: #fff; }
+
+.vi-banner--rfg91 .vi-banner__copy {
+  top: 18%;
+  left: 5%;
+  width: 42%;
+  min-height: 56%;
+  padding: 2.5% 3%;
+  color: #fff;
+  background: #22aae0;
+}
+
+.vi-banner--rfg91 .vi-banner__copy strong { font-size: clamp(25px, 3.2vw, 62px); }
+.vi-banner--rfg91 .vi-banner__copy span { font-size: clamp(20px, 2.2vw, 44px); }
+.vi-banner--rfg91::after {
+  content: "Dữ liệu từ phòng thí nghiệm UROVO";
+  position: absolute;
+  z-index: 2;
+  left: 5%;
+  bottom: 3%;
+  padding: .5% 1%;
+  color: #fff;
+  font-size: clamp(11px, 1.1vw, 22px);
+    background: #22aae0;
+}
+
+.vi-banner--pos .vi-banner__copy {
+  top: 21%;
+  left: 10%;
+  width: 48%;
+  min-height: 34%;
+  padding: 2.2% 2.8%;
+  color: #111;
+  background: #e2f2fb;
+}
+
+.vi-banner--pos .vi-banner__copy strong { font-size: clamp(26px, 3.4vw, 65px); }
+.vi-banner--pos .vi-banner__copy span { font-size: clamp(18px, 2vw, 40px); }
+
+.vi-home-image-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.vi-home-image-card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.vi-home-image-card__copy,
+.vi-home-image-card__badge {
+  position: absolute;
+  z-index: 2;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.vi-home-image-card--upad .vi-home-image-card__copy {
+  top: 2%;
+  left: 27%;
+  width: 48%;
+  padding: 1.3% 2%;
+  color: #111;
+  font-size: clamp(12px, 1.5vw, 28px);
+  font-weight: 700;
+  text-align: center;
+  background: #badff7;
+}
+
+.vi-home-image-card--dt50 .vi-home-image-card__copy {
+  top: 3%;
+  left: 18%;
+  width: 64%;
+  padding: 1.2% 2%;
+  color: #111;
+  font-size: clamp(11px, 1.45vw, 28px);
+  font-weight: 700;
+  text-align: center;
+  background: #dcf1fc;
+}
+
+.vi-home-image-card--dt50 .vi-home-image-card__badge {
+  top: 47%;
+  right: 8%;
+  width: 25%;
+  padding: 2% 1%;
+  color: #fff;
+  font-size: clamp(9px, 1.1vw, 20px);
+  font-weight: 700;
+  text-align: center;
+  background: linear-gradient(100deg, #1764e7, #0db5ed);
+}
+
+@media (max-width: 767px) {
+  .vi-banner__copy strong { font-size: clamp(25px, 8vw, 50px); }
+  .vi-banner__copy span { font-size: clamp(15px, 5vw, 30px); }
+  .vi-banner__copy p { font-size: clamp(12px, 3.5vw, 22px); }
+  .vi-banner__copy ul { font-size: clamp(11px, 3vw, 19px); }
+
+  .vi-banner--dt610 .vi-banner__copy { top: 3%; left: 4%; width: 90%; min-height: 44%; padding: 2.5% 3%; }
+  .vi-banner--dt610 .vi-banner__copy p { max-width: 86%; font-size: clamp(11px, 3.1vw, 18px); }
+  .vi-banner--dt610 .vi-banner__models { top: 28%; left: 5%; width: 90%; min-height: 20%; gap: 2%; font-size: clamp(10px, 2.7vw, 18px); }
+  .vi-banner--dt610 .vi-banner__models span { padding: 1.5% 2%; }
+
+  .vi-banner--sp35 .vi-banner__copy { top: 4%; left: 5%; width: 88%; min-height: 44%; padding: 3% 4%; }
+  .vi-banner--sp35 .vi-banner__copy span { font-size: clamp(15px, 4.6vw, 28px); }
+  .vi-banner--sp35 .vi-banner__copy ul { display: none; }
+
+  .vi-banner--rfid .vi-banner__copy { top: 4%; left: 6%; width: 88%; min-height: 27%; padding: 3% 4%; }
+  .vi-banner--rfid .vi-banner__copy strong { font-size: clamp(21px, 6vw, 38px); }
+
+  .vi-banner--gold .vi-banner__copy { top: 1%; left: 4%; width: 92%; min-height: 32%; padding: 3% 4%; }
+  .vi-banner--gold .vi-banner__copy strong { font-size: clamp(25px, 8vw, 48px); }
+  .vi-banner--gold::after {
+    content: "Trở thành Đối tác Vàng Android Enterprise";
+    position: absolute;
+    z-index: 2;
+    left: 4%;
+    bottom: 5%;
+    width: 92%;
+    padding: 3% 4%;
+    box-sizing: border-box;
+    color: #111;
+    font-size: clamp(17px, 5vw, 30px);
+    font-weight: 700;
+    text-align: center;
+    background: #daebfa;
+  }
+
+  .vi-banner--dt630 .vi-banner__copy { top: 9%; left: 4%; width: 46%; min-height: 70%; padding: 3%; }
+  .vi-banner--dt630 .vi-banner__copy strong { font-size: clamp(18px, 5vw, 32px); }
+  .vi-banner--dt630 .vi-banner__copy span { font-size: clamp(12px, 3vw, 20px); }
+  .vi-banner--dt630 .vi-banner__copy ul { font-size: clamp(9px, 2.2vw, 15px); }
+
+  .vi-banner--u100 .vi-banner__copy { top: 4%; left: 4%; width: 92%; min-height: 25%; padding: 3% 4%; }
+  .vi-banner--u100 .vi-banner__features { top: 76%; left: 4%; width: 92%; gap: 1%; }
+  .vi-banner--u100 .vi-banner__features span { padding: 4% 2%; font-size: clamp(8px, 2.1vw, 13px); border-radius: 5px; }
+
+  .vi-banner--k388 .vi-banner__copy { top: 2%; left: 4%; width: 61%; min-height: 48%; padding: 3%; }
+  .vi-banner--k388 .vi-banner__copy strong { font-size: clamp(18px, 5vw, 32px); }
+  .vi-banner--k388 .vi-banner__copy span { font-size: clamp(13px, 3.5vw, 22px); }
+
+  .vi-banner--rfg91 .vi-banner__copy { top: 2%; left: 4%; width: 60%; min-height: 38%; padding: 3%; }
+  .vi-banner--rfg91 .vi-banner__copy strong { font-size: clamp(20px, 6vw, 38px); }
+  .vi-banner--rfg91 .vi-banner__copy span { font-size: clamp(15px, 4.5vw, 28px); }
+
+  .vi-banner--pos .vi-banner__copy { top: 4%; left: 8%; width: 76%; min-height: 34%; padding: 3%; }
+  .vi-banner--pos .vi-banner__copy strong { font-size: clamp(21px, 6vw, 38px); }
+  .vi-banner--pos .vi-banner__copy span { font-size: clamp(14px, 4vw, 25px); }
+
+  .vi-home-image-card--upad .vi-home-image-card__copy,
+  .vi-home-image-card--dt50 .vi-home-image-card__copy { font-size: clamp(9px, 2.6vw, 16px); }
+  .vi-home-image-card--dt50 .vi-home-image-card__badge { font-size: clamp(8px, 2vw, 13px); }
+}
