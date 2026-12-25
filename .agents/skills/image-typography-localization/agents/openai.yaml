@@ -1,0 +1,8 @@
+interface:
+  display_name: "Image Typography Localization"
+  short_description: "Localize typography in images safely"
+  default_prompt: "Use $image-typography-localization to analyze and localize this image while preserving its original design."
+  brand_color: "#2563EB"
+
+policy:
+  allow_implicit_invocation: true

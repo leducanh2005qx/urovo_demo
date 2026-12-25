@@ -49,3 +49,18 @@ Trang chủ không chứa thẻ `<video>`, file video, iframe YouTube hoặc Vim
 - `assets/images/NRF27 NYC.png` và `assets/images/NRF2027_%E7%AB%96%E7%89%88Banner_602x954.png` — tên chính thức `NRF’27`, `Retail’s Big Show`, địa điểm và gian hàng; hiện giữ nguyên vì là thông tin sự kiện/địa danh chính thức.
 
 Nếu có file thiết kế gốc không chữ cho các tài nguyên cuối danh sách, có thể thay phần ảnh UI bằng bản đó rồi tiếp tục dựng chữ tiếng Việt bằng HTML/CSS mà không ảnh hưởng đến sản phẩm thật.
+
+## QC bản render trực tiếp — 25/12/2026
+
+- Đã render và kiểm tra 19 banner desktop/mobile trong `assets/images/vi-home/`.
+- Kích thước và tỷ lệ từng ảnh được giữ nguyên theo artwork gốc; không kéo méo sản phẩm, người mẫu, logo hoặc biểu tượng chứng nhận.
+- Chữ marketing tiếng Việt được dựng trực tiếp vào bản artwork riêng theo đúng vị trí, màu và cấu trúc ban đầu.
+- Lớp chữ HTML vẫn được giữ trong `index.html` cho ngữ nghĩa/trợ năng nhưng đã ẩn bằng `assets/css/home-vietnamese.css`, vì vậy không còn lớp chữ hoặc hộp nền thứ hai chồng lên banner.
+- Các tên `UROVO`, model, mã sản phẩm, RFID/Impinj Gen2X, Android Enterprise và chữ trong màn hình sản phẩm/chứng nhận được giữ nguyên theo quy tắc bảo vệ thuật ngữ.
+- Manifest kết quả: `assets/images/vi-home/homepage-vi.translations.json`.
+
+## NRF2027
+
+- Banner desktop/mobile NRF2027 đã có bản Việt hóa tại `assets/images/vi-home/vi-nrf-desktop.webp` và `assets/images/vi-home/vi-nrf-mobile.webp`.
+- Banner giữ nguyên `NRF2027`, `NRF’27`, `Retail’s Big Show`, UROVO, ngày sự kiện, tên địa điểm chính thức và mã gian hàng; phần mô tả, ngày và địa điểm hiển thị chính đã được dàn lại bằng tiếng Việt.
+- Các banner NRF trên `index.html` hiện liên kết đến trang nội bộ `nrf.html`, không còn trỏ trực tiếp tới ảnh remote.

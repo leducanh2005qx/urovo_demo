@@ -1,0 +1,11 @@
+# Python tooling for image-typography-localization.
+Pillow>=13.0
+numpy>=2.0
+fonttools>=4.0
+opencv-python-headless>=5.1
+pytesseract==0.3.13
+CairoSVG==2.9.1
+
+# OCR engine (not installed by pip): Tesseract OCR 5.5.3.20260724.
+# Local Windows installation: .tools/tesseract/tesseract.exe
+# Required language data for this project: .tools/tesseract/tessdata/vie.traineddata

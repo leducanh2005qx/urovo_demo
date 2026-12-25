@@ -442,3 +442,13 @@
   .vi-home-image-card--upad .vi-home-image-card__copy,
   .vi-home-image-card--dt50 .vi-home-image-card__copy { top: 5%; left: 20%; width: 60%; }
 }
+
+/* Reviewed Vietnamese copy is baked into the locale-specific artwork. Keep
+   the semantic HTML in the page, but do not paint a second text layer over it. */
+.vi-banner__copy,
+.vi-banner__models,
+.vi-banner__features,
+.vi-home-image-card__copy,
+.vi-home-image-card__badge {
+  display: none !important;
+}

@@ -1,0 +1,210 @@
+{
+  "source": "assets/images/* homepage banner artwork",
+  "locale": "vi-VN",
+  "protected_tokens": [
+    "UROVO",
+    "DT610",
+    "DT630",
+    "SP35",
+    "U100",
+    "K388 Pro",
+    "RFG91",
+    "i9200",
+    "UPad",
+    "DT50",
+    "RFID",
+    "Impinj Gen2X",
+    "Android Enterprise"
+  ],
+  "items": [
+    {
+      "output": "assets/images/vi-home/vi-dt610-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-dt610-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        750,
+        1180
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-sp35-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1968,
+        799
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-sp35-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        750,
+        1180
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-rfid-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-rfid-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        750,
+        1180
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-gold-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-gold-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1535,
+        2732
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-dt630.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-u100-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-u100-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        750,
+        1180
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-k388-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-k388-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        750,
+        1180
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-rfg91-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-rfg91-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        750,
+        1180
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-pos-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-pos-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        750,
+        1180
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-upad.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-dt50.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-nrf-desktop.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        1920,
+        780
+      ]
+    },
+    {
+      "output": "assets/images/vi-home/vi-nrf-mobile.webp",
+      "locale": "vi-VN",
+      "status": "approved",
+      "dimensions": [
+        602,
+        954
+      ]
+    }
+  ]
+}
